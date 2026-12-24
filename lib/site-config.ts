@@ -164,6 +164,15 @@ export const projects: Project[] = [
   },
 ];
 
+export const publication = {
+  doi: "10.61616/rvdc.v7i2.1551",
+  url: "https://doi.org/10.61616/rvdc.v7i2.1551",
+  year: "2026",
+  journal: "Revista Veritas de Difusão Científica",
+  citation: "7(2), 283–307",
+  authors: "Miguel Steven Vera Sinche, Leiver Anibal Lazo Chica, Bertha Eugenia Mazón Olivo",
+};
+
 export const extraProjects: {
   name: string;
   repo: string;

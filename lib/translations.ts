@@ -5,6 +5,7 @@ const es = {
     about: "Sobre mí",
     projects: "Proyectos",
     skills: "Habilidades",
+    publication: "Publicación",
     contact: "Contacto",
     role: "Full-stack",
   },
@@ -61,6 +62,18 @@ const es = {
     demo: "Demo",
     repos: "repos públicos",
   },
+  publication: {
+    heading: "Publicación científica",
+    intro: "Investigación aplicada en ciencia de datos e inteligencia de negocios para el sector cacaotero ecuatoriano.",
+    type: "Artículo de investigación",
+    title:
+      "Ciencia de Datos e Inteligencia de Negocios para Visualización y Pronóstico de la Productividad y Comercialización del Sector Cacaotero Ecuatoriano",
+    summary:
+      "Estudio que aplica CRISP-DM y un proceso ETL con Python para integrar datos oficiales de 2016 a 2025 en un data lake y evaluar modelos de series temporales (SARIMA, Prophet, ARIMA y Holt) para pronosticar producción y precios del cacao. Los hallazgos se publican en un dashboard interactivo de Tableau Public.",
+    keywords: ["Cacao", "Ciencia de datos", "Inteligencia de negocios", "CRISP-DM", "Pronóstico"],
+    read: "Leer artículo",
+    doiLabel: "DOI",
+  },
   contact: {
     heading: "¿Hablamos?",
     intro: "Un proyecto entre manos, una vacante abierta o solo curiosidad por algún repo. Respondo rápido.",
@@ -88,6 +101,7 @@ const en: typeof es = {
     about: "About",
     projects: "Projects",
     skills: "Skills",
+    publication: "Publication",
     contact: "Contact",
     role: "Full-stack",
   },
@@ -143,6 +157,18 @@ const en: typeof es = {
     source: "Code",
     demo: "Demo",
     repos: "public repos",
+  },
+  publication: {
+    heading: "Research publication",
+    intro: "Applied data science and business intelligence research for Ecuador's cocoa sector.",
+    type: "Research article",
+    title:
+      "Ciencia de Datos e Inteligencia de Negocios para Visualización y Pronóstico de la Productividad y Comercialización del Sector Cacaotero Ecuatoriano",
+    summary:
+      "Study applying CRISP-DM and a Python ETL pipeline to integrate official 2016–2025 data into a layered data lake and evaluate time-series models (SARIMA, Prophet, ARIMA and Holt) to forecast cocoa production and prices. Findings are published in an interactive Tableau Public dashboard.",
+    keywords: ["Cocoa", "Data science", "Business intelligence", "CRISP-DM", "Forecasting"],
+    read: "Read article",
+    doiLabel: "DOI",
   },
   contact: {
     heading: "Let's talk?",

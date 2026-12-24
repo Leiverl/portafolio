@@ -27,7 +27,8 @@ Visitors scan on desktop and mobile, in light or dark environments, and often sw
 - Single-page Next.js 16 App Router site with Tailwind CSS v4, Motion and Phosphor icons.
 - Spanish / English toggle persisted in localStorage; language defaults from browser locale.
 - Light / dark theme persisted in localStorage; theme applied before paint.
-- Sections: Hero, About, Featured projects, Skills, Also on GitHub, Contact, Footer.
+- Sections: Hero, About, Featured projects, Skills, Also on GitHub, Scientific publication, Contact, Footer.
+- Scientific article listed with DOI: "Ciencia de Datos e Inteligencia de Negocios para Visualización y Pronóstico de la Productividad y Comercialización del Sector Cacaotero Ecuatoriano", Revista Veritas de Difusão Científica 7(2), 283–307 (2026), https://doi.org/10.61616/rvdc.v7i2.1551; co-authored by Leiver Anibal Lazo Chica.
 - Featured order: Velmac, Pristino, UniFix TI, PetCare. Project facts and live demo links are sourced from `lib/site-config.ts`; covers live in `public/projects/`.
 - Velmac's source repository is private; its card exposes the live demo and a "private source" label instead of a broken repository link.
 - Copy lives in `lib/translations.ts`; public repository count is stated as 10.

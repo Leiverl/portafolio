@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Moon, Sun } from "@phosphor-icons/react";
 import { useApp } from "@/components/app-provider";
 
-const NAV_KEYS = ["about", "projects", "skills", "contact"] as const;
+const NAV_KEYS = ["about", "projects", "skills", "publication", "contact"] as const;
 
 export function Navbar() {
   const { t, lang, setLang, theme, setTheme } = useApp();
@@ -27,7 +27,7 @@ export function Navbar() {
           </span>
         </Link>
 
-        <div className="hidden items-center gap-7 md:flex">
+        <div className="hidden items-center gap-6 lg:flex">
           {NAV_KEYS.map((key) => (
             <Link
               key={key}
