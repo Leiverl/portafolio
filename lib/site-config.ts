@@ -167,6 +167,8 @@ export const projects: Project[] = [
 export const publication = {
   doi: "10.61616/rvdc.v7i2.1551",
   url: "https://doi.org/10.61616/rvdc.v7i2.1551",
+  dashboard:
+    "https://public.tableau.com/views/CacaoEcuador/DASHBOARD-PRODUCCION?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link",
   year: "2026",
   journal: "Revista Veritas de Difusão Científica",
   citation: "7(2), 283–307",

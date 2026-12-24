@@ -72,6 +72,7 @@ const es = {
       "Estudio que aplica CRISP-DM y un proceso ETL con Python para integrar datos oficiales de 2016 a 2025 en un data lake y evaluar modelos de series temporales (SARIMA, Prophet, ARIMA y Holt) para pronosticar producción y precios del cacao. Los hallazgos se publican en un dashboard interactivo de Tableau Public.",
     keywords: ["Cacao", "Ciencia de datos", "Inteligencia de negocios", "CRISP-DM", "Pronóstico"],
     read: "Leer artículo",
+    dashboard: "Ver dashboard",
     doiLabel: "DOI",
   },
   contact: {
@@ -168,6 +169,7 @@ const en: typeof es = {
       "Study applying CRISP-DM and a Python ETL pipeline to integrate official 2016–2025 data into a layered data lake and evaluate time-series models (SARIMA, Prophet, ARIMA and Holt) to forecast cocoa production and prices. Findings are published in an interactive Tableau Public dashboard.",
     keywords: ["Cocoa", "Data science", "Business intelligence", "CRISP-DM", "Forecasting"],
     read: "Read article",
+    dashboard: "Open dashboard",
     doiLabel: "DOI",
   },
   contact: {

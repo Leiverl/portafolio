@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUpRight } from "@phosphor-icons/react";
+import { ArrowUpRight, ChartLineUp } from "@phosphor-icons/react";
 import { useApp } from "@/components/app-provider";
 import { publication } from "@/lib/site-config";
 
@@ -73,20 +73,37 @@ export function Publication() {
               </a>
             </div>
 
-            <a
-              href={publication.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="focus-ring group inline-flex h-12 items-center gap-2 self-start rounded-full bg-accent px-5 text-sm font-semibold text-on-accent transition-colors duration-150 hover:bg-foreground hover:text-background active:scale-[0.98] lg:self-auto"
-            >
-              {t.publication.read}
-              <ArrowUpRight
-                size={16}
-                weight="bold"
-                aria-hidden
-                className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              />
-            </a>
+            <div className="flex flex-wrap items-center gap-3 lg:flex-col lg:items-end">
+              <a
+                href={publication.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="focus-ring group inline-flex h-12 items-center gap-2 rounded-full bg-accent px-5 text-sm font-semibold text-on-accent transition-colors duration-150 hover:bg-foreground hover:text-background active:scale-[0.98]"
+              >
+                {t.publication.read}
+                <ArrowUpRight
+                  size={16}
+                  weight="bold"
+                  aria-hidden
+                  className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </a>
+              <a
+                href={publication.dashboard}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="focus-ring group inline-flex h-12 items-center gap-2 rounded-full border border-line px-5 text-sm font-semibold text-foreground transition-colors duration-150 hover:border-accent hover:text-accent active:scale-[0.98]"
+              >
+                <ChartLineUp size={17} weight="bold" aria-hidden />
+                {t.publication.dashboard}
+                <ArrowUpRight
+                  size={16}
+                  weight="bold"
+                  aria-hidden
+                  className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </a>
+            </div>
           </div>
         </div>
       </article>
