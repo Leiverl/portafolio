@@ -1,6 +1,13 @@
 "use client";
 
-import { ArrowUpRight, EnvelopeSimple, GithubLogo, LinkedinLogo } from "@phosphor-icons/react";
+import {
+  ArrowUpRight,
+  EnvelopeSimple,
+  GithubLogo,
+  LinkedinLogo,
+  Phone,
+  WhatsappLogo,
+} from "@phosphor-icons/react";
 import { useApp } from "@/components/app-provider";
 import { siteConfig } from "@/lib/site-config";
 
@@ -23,19 +30,41 @@ export function Contact() {
           <div className="flex flex-col gap-3 lg:col-span-5">
             <a
               href={`mailto:${siteConfig.email}`}
-              className="focus-ring group flex h-14 items-center justify-between rounded-full bg-accent px-6 text-base font-semibold text-on-accent transition-colors duration-150 hover:bg-foreground hover:text-background active:scale-[0.98]"
+              aria-label={`${t.contact.email}: ${siteConfig.email}`}
+              className="focus-ring group flex h-14 items-center justify-between gap-3 rounded-full bg-accent px-6 text-sm font-semibold text-on-accent transition-colors duration-150 hover:bg-foreground hover:text-background active:scale-[0.98] sm:text-base"
             >
-              <span className="inline-flex items-center gap-2.5">
-                <EnvelopeSimple size={19} weight="bold" aria-hidden />
-                {t.contact.email}
+              <span className="inline-flex min-w-0 items-center gap-2.5">
+                <EnvelopeSimple size={19} weight="bold" aria-hidden className="shrink-0" />
+                <span className="truncate">{siteConfig.email}</span>
               </span>
               <ArrowUpRight
                 size={19}
                 weight="bold"
                 aria-hidden
-                className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                className="shrink-0 transition-transform duration-200 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
               />
             </a>
+
+            <div className="grid gap-3 min-[380px]:grid-cols-2">
+              <a
+                href={`tel:${siteConfig.phone}`}
+                aria-label={`${t.contact.phone}: ${siteConfig.phoneDisplay}`}
+                className="focus-ring inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-line px-4 text-sm font-semibold text-foreground transition-colors duration-150 hover:border-accent hover:text-accent active:scale-[0.98]"
+              >
+                <Phone size={16} weight="bold" aria-hidden className="shrink-0" />
+                {siteConfig.phoneDisplay}
+              </a>
+              <a
+                href={`https://wa.me/${siteConfig.whatsapp}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="focus-ring inline-flex h-12 items-center justify-center gap-2 rounded-full border border-line px-4 text-sm font-semibold text-foreground transition-colors duration-150 hover:border-accent hover:text-accent active:scale-[0.98]"
+              >
+                <WhatsappLogo size={17} weight="bold" aria-hidden />
+                {t.contact.whatsapp}
+              </a>
+            </div>
+
             <div className="grid grid-cols-2 gap-3">
               <a
                 href={siteConfig.github}
@@ -56,7 +85,6 @@ export function Contact() {
                 {t.contact.linkedin}
               </a>
             </div>
-            <p className="mt-2 px-2 font-mono text-xs text-muted">{siteConfig.email}</p>
           </div>
         </div>
       </div>
