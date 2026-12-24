@@ -8,7 +8,7 @@ export function Contact() {
   const { t } = useApp();
 
   return (
-    <section id="contact" className="cv-auto scroll-mt-24 bg-field text-field-fg">
+    <section id="contact" className="scroll-mt-24 bg-field text-field-fg">
       <div className="mx-auto max-w-6xl px-5 py-24 md:px-8 md:py-32">
         <div className="grid gap-12 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">

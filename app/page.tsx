@@ -9,7 +9,7 @@ import { Footer } from "@/components/sections/footer";
 
 export default function Home() {
   return (
-    <main className="flex-1">
+    <main className="flex-1 bg-background">
       <Navbar />
       <Hero />
       <About />

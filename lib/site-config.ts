@@ -1,12 +1,13 @@
 export type Project = {
   id: string;
   name: string;
-  repo: string;
+  repo: string | null;
   demo: string | null;
   accent: string;
   stack: string[];
-  fact: string;
+  fact: { es: string; en: string };
   img: string;
+  gallery?: { src: string; alt: { es: string; en: string } }[];
   sector: { es: string; en: string };
   tagline: { es: string; en: string };
   description: { es: string; en: string };
@@ -26,94 +27,170 @@ export const siteConfig = {
 
 export const projects: Project[] = [
   {
+    id: "velmac",
+    name: "Velmac",
+    repo: null,
+    demo: "https://velmac.amplify.app",
+    accent: "#2a9d8f",
+    stack: [
+      "React 19",
+      "Vite 6",
+      "Tailwind CSS 4",
+      "NestJS 10",
+      "PostgreSQL 16",
+      "Electron 33",
+      "AWS Amplify",
+    ],
+    fact: {
+      es: "Multi-tenant · Odontograma FDI · Facturación SRI",
+      en: "Multi-tenant · FDI odontogram · SRI billing",
+    },
+    img: "/projects/velmac.webp",
+    gallery: [
+      {
+        src: "/projects/velmac-ficha.webp",
+        alt: { es: "Ficha clínica del paciente en Velmac", en: "Patient clinical record in Velmac" },
+      },
+      {
+        src: "/projects/velmac-odontograma.webp",
+        alt: { es: "Odontograma interactivo FDI en Velmac", en: "Interactive FDI odontogram in Velmac" },
+      },
+      {
+        src: "/projects/velmac-facturas.webp",
+        alt: { es: "Facturación y caja con SRI en Velmac", en: "SRI billing and cash desk in Velmac" },
+      },
+    ],
+    featured: true,
+    sector: { es: "Salud dental · SaaS", en: "Dental care · SaaS" },
+    tagline: {
+      es: "Historia clínica, agenda y facturación SRI",
+      en: "Clinical records, scheduling and SRI billing",
+    },
+    description: {
+      es: "SaaS multi-tenant white-label para clínicas y consultorios dentales: odontograma FDI, Formulario 033 MSP, recetas ACESS, facturación electrónica SRI, caja, inventario y WhatsApp con chatbot.",
+      en: "Multi-tenant white-label SaaS for dental clinics and practices: FDI odontogram, MSP Form 033, ACESS prescriptions, SRI e-invoicing, cash desk, inventory and WhatsApp chatbot.",
+    },
+  },
+  {
     id: "pristino",
     name: "Pristino",
     repo: "https://github.com/Leiverl/pristino",
-    demo: null,
+    demo: "https://pristino-dashboard.amplify.app",
     accent: "#34d399",
-    stack: ["NestJS 11", "Next.js 16", "Prisma", "PostgreSQL", "Expo", "TFLite", "Turborepo"],
-    fact: "Monorepo Turborepo · 10 migraciones",
+    stack: [
+      "NestJS 11",
+      "Next.js 16",
+      "Prisma",
+      "PostgreSQL",
+      "Expo 57",
+      "TFLite",
+      "AWS Amplify",
+    ],
+    fact: {
+      es: "AWS Amplify Gen 3 · Bedrock · ML WSSV on-device",
+      en: "AWS Amplify Gen 3 · Bedrock · on-device WSSV ML",
+    },
     img: "/projects/pristino.png",
-    featured: true,
     sector: { es: "Agroexportación · Trazabilidad", en: "Agri-export · Traceability" },
     tagline: {
       es: "Trazabilidad sanitaria del camarón",
-      en: "Shrimp traceability reimagined",
+      en: "Shrimp lot pre-export control",
     },
     description: {
-      es: "Plataforma de trazabilidad para exportación de camarón con cumplimiento EUDR: ML on-device, reportes inmutables y visor público multiidioma.",
-      en: "Traceability platform for shrimp exports with EUDR compliance: on-device ML, immutable reports and a multilingual public viewer.",
+      es: "Plataforma de control preexportación y trazabilidad sanitaria de lotes de camarón: cribado WSSV on-device, evidencia de laboratorio, reportes inmutables y visor público en ES/EN/JA/ZH.",
+      en: "Pre-export control and sanitary traceability platform for shrimp lots: on-device WSSV screening, lab evidence, immutable reports and a public viewer in ES/EN/JA/ZH.",
     },
   },
   {
     id: "unifix",
     name: "UniFix TI",
     repo: "https://github.com/Leiverl/unifix",
-    demo: "https://unifix.vercel.app",
+    demo: "https://unifix-ti.amplify.app",
     accent: "#fbbf24",
-    stack: ["NestJS", "Prisma", "Next.js 14", "Expo", "PostgreSQL"],
-    fact: "26 tests E2E (Playwright)",
-    img: "/projects/unifix.svg",
+    stack: [
+      "NestJS 10",
+      "Next.js 15",
+      "PostgreSQL",
+      "Expo SDK 51",
+      "Tailwind CSS",
+      "AWS Amplify",
+    ],
+    fact: {
+      es: "Mapa de aulas por activo · QR · clasificador NLP",
+      en: "Classroom asset map · QR · NLP classifier",
+    },
+    img: "/projects/unifix.webp",
     sector: { es: "Educación · Soporte TI", en: "Education · IT support" },
     tagline: {
-      es: "Gestión de incidentes universitarios",
-      en: "University IT incident management",
+      es: "Gestión de incidentes y activos de la FIC",
+      en: "IT incident and asset management for FIC",
     },
     description: {
-      es: "Sistema de tickets tecnológicos con roles admin, técnico y estudiante, QR, gamificación y analítica para una universidad ecuatoriana.",
-      en: "Tech ticket system with admin, technician and student roles, QR, gamification and analytics for an Ecuadorian university.",
-    },
-  },
-  {
-    id: "gourmetsync",
-    name: "GourmetSync",
-    repo: "https://github.com/Leiverl/restaurante",
-    demo: null,
-    accent: "#fb7185",
-    stack: ["Next.js 14", "NestJS 10", "TypeORM", "PostgreSQL"],
-    fact: "Menú, reservas y pedidos en tiempo real",
-    img: "/projects/gourmetsync.webp",
-    sector: { es: "Hostelería · Pedidos", en: "Hospitality · Orders" },
-    tagline: {
-      es: "Plataforma integral de restaurantes",
-      en: "All-in-one restaurant platform",
-    },
-    description: {
-      es: "Menú digital con carrito, reservas, pedidos en tiempo real y panel de administración para el frente y la cocina.",
-      en: "Digital menu with cart, reservations, real-time orders and an admin dashboard for front-of-house and kitchen.",
+      es: "Sistema para la Facultad de Ingeniería Civil de la UTMACH: mapa de cada aula por activos, tickets con tablero kanban, QR por aula, clasificador NLP y analítica.",
+      en: "System for UTMACH's Civil Engineering Faculty: per-classroom asset maps, kanban ticket board, QR per classroom, NLP classifier and analytics.",
     },
   },
   {
     id: "petcare",
     name: "PetCare",
     repo: "https://github.com/Leiverl/adopcion_mascotas",
-    demo: null,
+    demo: "https://petcare-web.amplify.app",
     accent: "#38bdf8",
-    stack: ["NestJS 11", "Angular 20", "Flutter", "MongoDB", "Socket.IO"],
-    fact: "3 clientes: API, panel y app",
-    img: "/projects/petcare.svg",
+    stack: [
+      "NestJS 11",
+      "Angular 20",
+      "Ionic 8",
+      "Flutter",
+      "PostgreSQL",
+      "AWS Amplify",
+    ],
+    fact: {
+      es: "PWA + panel Angular + app Flutter · AWS Amplify",
+      en: "PWA + Angular panel + Flutter app · AWS Amplify",
+    },
+    img: "/projects/petcare.webp",
     sector: { es: "Refugios · Adopción", en: "Shelters · Adoption" },
     tagline: {
-      es: "Adopción de mascotas, 3 clientes",
-      en: "Pet adoption, 3 clients",
+      es: "Adopción de mascotas en tres clientes",
+      en: "Pet adoption across three clients",
     },
     description: {
-      es: "Ecosistema de adopción con API, panel de administración en Angular y app móvil en Flutter, con chat en tiempo real entre adoptante y refugio.",
-      en: "Adoption ecosystem with API, Angular admin panel and Flutter mobile app, with real-time chat between adopter and shelter.",
+      es: "Ecosistema de adopción con API NestJS, PWA en Ionic y Angular para adoptantes, panel Angular para refugios y app Flutter, con chat, notificaciones y eventos.",
+      en: "Adoption ecosystem with a NestJS API, Ionic and Angular PWA for adopters, Angular shelter panel and Flutter app, with chat, notifications and events.",
     },
   },
 ];
 
-export const extraProjects = [
-  { name: "Facturación & Co.", repo: "https://github.com/Leiverl/facturacion-", note: { es: "SRI + punto de venta web", en: "SRI + web POS" } },
-  { name: "Clínica Dental", repo: "https://github.com/Leiverl/clinica_dental", note: { es: "Multi-tenant con NestJS", en: "Multi-tenant with NestJS" } },
-  { name: "VelmacSafe", repo: "https://github.com/Leiverl/aseguropro", note: { es: "Seguros: web + móvil", en: "Insurance: web + mobile" } },
+export const extraProjects: {
+  name: string;
+  repo: string;
+  demo: string | null;
+  note: { es: string; en: string };
+}[] = [
+  {
+    name: "Facturación & Co.",
+    repo: "https://github.com/Leiverl/facturacion-",
+    demo: "https://facturacion-frontend-azure.vercel.app",
+    note: { es: "Facturación y POS para Distribuidora M&C", en: "Billing and POS for Distribuidora M&C" },
+  },
+  {
+    name: "GourmetSync",
+    repo: "https://github.com/Leiverl/restaurante",
+    demo: null,
+    note: { es: "Restaurantes: menú, reservas y pedidos", en: "Restaurants: menu, bookings and orders" },
+  },
+  {
+    name: "VelmacSafe",
+    repo: "https://github.com/Leiverl/aseguropro",
+    demo: null,
+    note: { es: "Seguros: web + móvil", en: "Insurance: web + mobile" },
+  },
 ];
 
 export const skillGroups = [
   {
     id: "frontend",
-    skills: ["React", "Next.js", "Tailwind CSS", "Angular", "Vite", "React Native"],
+    skills: ["React", "Next.js", "Tailwind CSS", "Angular", "Vite", "React Native", "Ionic", "Flutter"],
   },
   {
     id: "backend",
@@ -125,7 +202,7 @@ export const skillGroups = [
   },
   {
     id: "devops",
-    skills: ["Railway", "Vercel", "Netlify", "Docker", "GitHub Actions", "VPS Contabo"],
+    skills: ["Railway", "Vercel", "Netlify", "Docker", "GitHub Actions", "VPS Contabo", "AWS Amplify"],
   },
   {
     id: "qa",

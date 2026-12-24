@@ -9,7 +9,7 @@ export function Skills() {
   return (
     <section
       id="skills"
-      className="cv-auto scroll-mt-24 border-y border-line bg-surface"
+      className="scroll-mt-24 border-y border-line bg-surface"
     >
       <div className="mx-auto max-w-6xl px-5 py-24 md:px-8 md:py-28">
         <div className="grid gap-6 lg:grid-cols-12 lg:items-end">

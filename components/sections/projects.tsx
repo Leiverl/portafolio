@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowUpRight, GithubLogo } from "@phosphor-icons/react";
+import { ArrowUpRight, GithubLogo, Lock } from "@phosphor-icons/react";
 import { useApp } from "@/components/app-provider";
 import { Reveal } from "@/components/ui/reveal";
 import { projects } from "@/lib/site-config";
@@ -27,15 +27,22 @@ function CardLinks({ project }: { project: Project }) {
           />
         </a>
       ) : null}
-      <a
-        href={project.repo}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="focus-ring inline-flex h-11 items-center gap-2 rounded-full border border-line px-5 text-sm font-semibold transition-colors duration-150 hover:bg-surface active:scale-[0.98]"
-      >
-        <GithubLogo size={16} weight="bold" aria-hidden />
-        {t.projects.source}
-      </a>
+      {project.repo ? (
+        <a
+          href={project.repo}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="focus-ring inline-flex h-11 items-center gap-2 rounded-full border border-line px-5 text-sm font-semibold transition-colors duration-150 hover:bg-surface active:scale-[0.98]"
+        >
+          <GithubLogo size={16} weight="bold" aria-hidden />
+          {t.projects.source}
+        </a>
+      ) : (
+        <span className="inline-flex h-11 items-center gap-2 rounded-full border border-line px-5 text-sm font-semibold text-muted">
+          <Lock size={15} weight="bold" aria-hidden />
+          {t.projects.privateSource}
+        </span>
+      )}
     </div>
   );
 }
@@ -64,6 +71,24 @@ function ProjectRecord({ project, index }: { project: Project; index: number }) 
               className="object-cover object-top"
             />
           </div>
+          {project.gallery?.length ? (
+            <div className="mt-2 grid grid-cols-3 gap-2">
+              {project.gallery.map((shot) => (
+                <div
+                  key={shot.src}
+                  className="relative aspect-[16/10] overflow-hidden rounded-lg border border-line bg-surface-raised"
+                >
+                  <Image
+                    src={shot.src}
+                    alt={shot.alt[lang]}
+                    fill
+                    sizes="(max-width: 1024px) 30vw, 200px"
+                    className="object-cover object-top"
+                  />
+                </div>
+              ))}
+            </div>
+          ) : null}
         </div>
 
         <div
@@ -110,7 +135,7 @@ function ProjectRecord({ project, index }: { project: Project; index: number }) 
               className="mt-1.5 size-1.5 shrink-0 rounded-full"
               style={{ background: project.accent }}
             />
-            {project.fact}
+            {project.fact[lang]}
           </p>
 
           <div className="mt-7">
@@ -128,7 +153,7 @@ export function Projects() {
   return (
     <section
       id="projects"
-      className="cv-auto mx-auto max-w-6xl scroll-mt-24 px-5 py-24 md:px-8 md:py-32"
+      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-24 md:px-8 md:py-32"
     >
       <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
         <div className="lg:col-span-7">

@@ -16,7 +16,7 @@ A personal portfolio that presents Leiver Lazo as a full-stack developer from El
 
 ## Positioning
 
-Four real end-to-end systems shipped by one developer, including EUDR shrimp-export traceability (Pristino), a university IT ticketing platform (UniFix TI), a restaurant platform (GourmetSync) and a three-client pet adoption ecosystem (PetCare). Breadth across TypeScript, NestJS, Next.js, Angular, React Native, Flutter, PostgreSQL and MongoDB, plus a stated ability to adopt new stacks quickly.
+Four real end-to-end systems shipped by one developer, led by Velmac (a multi-tenant dental clinic SaaS with SRI billing), followed by EUDR shrimp-export traceability (Pristino), a university IT incident and asset platform (UniFix TI) and a three-client pet adoption ecosystem (PetCare). Breadth across TypeScript, NestJS, Next.js, Angular, Ionic, React Native, Flutter, PostgreSQL and MongoDB, deployed on AWS Amplify and Vercel, plus a stated ability to adopt new stacks quickly.
 
 ## Operating Context
 
@@ -28,7 +28,8 @@ Visitors scan on desktop and mobile, in light or dark environments, and often sw
 - Spanish / English toggle persisted in localStorage; language defaults from browser locale.
 - Light / dark theme persisted in localStorage; theme applied before paint.
 - Sections: Hero, About, Featured projects, Skills, Also on GitHub, Contact, Footer.
-- Project facts are sourced from `lib/site-config.ts`; project covers live in `public/projects/`.
+- Featured order: Velmac, Pristino, UniFix TI, PetCare. Project facts and live demo links are sourced from `lib/site-config.ts`; covers live in `public/projects/`.
+- Velmac's source repository is private; its card exposes the live demo and a "private source" label instead of a broken repository link.
 - Copy lives in `lib/translations.ts`; public repository count is stated as 10.
 
 ## Brand Commitments
@@ -40,7 +41,8 @@ Visitors scan on desktop and mobile, in light or dark environments, and often sw
 ## Evidence on Hand
 
 - `lib/site-config.ts`: projects, stack, links, email, GitHub, LinkedIn.
-- `public/projects/`: `pristino.png`, `unifix.svg`, `gourmetsync.webp`, `petcare.svg`.
+- `public/projects/`: `velmac.webp` plus `velmac-ficha.webp`, `velmac-odontograma.webp`, `velmac-facturas.webp`, `pristino.png`, `unifix.webp`, `petcare.webp`.
+- Live demos verified on 2026-12-24: velmac.amplify.app, pristino-dashboard.amplify.app, unifix-ti.amplify.app, petcare-web.amplify.app, facturacion-frontend-azure.vercel.app.
 - `lib/translations.ts`: bilingual product copy.
 - No portrait photo, no real testimonials, no project dates or client logos on file.
 

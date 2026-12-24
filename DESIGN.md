@@ -8,11 +8,11 @@
 
 | Token | Light | Dark | Role |
 | --- | --- | --- | --- |
-| `--background` | `#f1f3ec` | `#0c1714` | Page ground |
+| `--background` | `#f7f8f4` | `#0c1714` | Page ground (also set on `html`, `body` and `main`) |
 | `--foreground` | `#10201b` | `#edf1e8` | Body text |
-| `--surface` | `#e7ece3` | `#11211d` | Raised bands, plates |
-| `--surface-raised` | `#dce5da` | `#172c26` | Image backing |
-| `--line` | `#c9d4ca` | `#243a33` | Hairline rules, borders |
+| `--surface` | `#edf1ea` | `#11211d` | Raised bands, plates |
+| `--surface-raised` | `#e3e9e0` | `#172c26` | Image backing |
+| `--line` | `#cdd7ce` | `#243a33` | Hairline rules, borders |
 | `--muted` | `#50635a` | `#9cb0a5` | Secondary copy (AA on background) |
 | `--accent` | `#c0461e` | `#ff8a65` | Links, actions, badges |
 | `--accent-strong` | `#a63a16` | `#ffa184` | Hover state of accent fills |
@@ -39,6 +39,8 @@ Project accents (`lib/site-config.ts`) are used only as small status dots, never
 - Container `max-w-6xl` with `px-5 md:px-8`; sections `py-24 md:py-28/32`.
 - 12-column grid: hero copy (7) + manifest plate (5); about heading (4) + copy (7, offset to column 6); projects alternate plate (7) and copy (5).
 - No repeated icon-card grid. Projects are editorial records; skills are a definition list; extra repos are ruled rows.
+- Featured order: Velmac (flagship, with a three-shot gallery under the cover), Pristino, UniFix TI, PetCare. Covers are real screenshots of each live product, not mocks or painterly overlays.
+- No `content-visibility: auto` on sections: every section paints its content and ground on first scroll so backgrounds and copy never appear blank.
 - Header is a constant dark field bar, fixed, with 44px controls on mobile and 40px on desktop.
 
 ## Signature Element

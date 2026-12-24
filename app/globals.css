@@ -56,11 +56,11 @@
 
 :root {
   color-scheme: light;
-  --background: #f1f3ec;
+  --background: #f7f8f4;
   --foreground: #10201b;
-  --surface: #e7ece3;
-  --surface-raised: #dce5da;
-  --line: #c9d4ca;
+  --surface: #edf1ea;
+  --surface-raised: #e3e9e0;
+  --line: #cdd7ce;
   --muted: #50635a;
   --accent: #c0461e;
   --accent-strong: #a63a16;
@@ -114,6 +114,7 @@
 }
 
 html {
+  background: var(--background);
   scroll-behavior: smooth;
 }
 
@@ -137,11 +138,6 @@ body {
 .focus-ring-field:focus-visible {
   outline: 2px solid var(--field-accent);
   outline-offset: 3px;
-}
-
-.cv-auto {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 720px;
 }
 
 @media (prefers-reduced-motion: reduce) {

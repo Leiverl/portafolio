@@ -40,6 +40,7 @@ const es = {
     flagship: "Destacado",
     demo: "Demo en vivo",
     source: "Código",
+    privateSource: "Código privado",
   },
   skills: {
     heading: "Habilidades",
@@ -55,7 +56,8 @@ const es = {
   extra: {
     heading: "También en GitHub",
     intro: "Proyectos adicionales y versiones de escritorio.",
-    source: "Ver código",
+    source: "Código",
+    demo: "Demo",
     repos: "repos públicos",
   },
   contact: {
@@ -118,6 +120,7 @@ const en: typeof es = {
     flagship: "Flagship",
     demo: "Live demo",
     source: "Source",
+    privateSource: "Private source",
   },
   skills: {
     heading: "Skills",
@@ -133,7 +136,8 @@ const en: typeof es = {
   extra: {
     heading: "Also on GitHub",
     intro: "Additional projects and desktop versions.",
-    source: "View code",
+    source: "Code",
+    demo: "Demo",
     repos: "public repos",
   },
   contact: {
