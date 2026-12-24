@@ -65,12 +65,6 @@
   --accent: #c0461e;
   --accent-strong: #a63a16;
   --on-accent: #fff7f0;
-  --field: #0e2b25;
-  --field-fg: #eef2e8;
-  --field-muted: #a9c0b5;
-  --field-line: #29443d;
-  --field-accent: #ff8a65;
-  --field-ink: #1a0c06;
 }
 
 .dark {
@@ -84,12 +78,6 @@
   --accent: #ff8a65;
   --accent-strong: #ffa184;
   --on-accent: #1a0c06;
-  --field: #081512;
-  --field-fg: #eef2e8;
-  --field-muted: #93aca1;
-  --field-line: #213a33;
-  --field-accent: #ff8a65;
-  --field-ink: #1a0c06;
 }
 
 @theme inline {
@@ -102,12 +90,6 @@
   --color-accent: var(--accent);
   --color-accent-strong: var(--accent-strong);
   --color-on-accent: var(--on-accent);
-  --color-field: var(--field);
-  --color-field-fg: var(--field-fg);
-  --color-field-muted: var(--field-muted);
-  --color-field-line: var(--field-line);
-  --color-field-accent: var(--field-accent);
-  --color-field-ink: var(--field-ink);
   --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "Spline Sans Mono", ui-monospace, SFMono-Regular, monospace;
@@ -126,17 +108,12 @@ body {
 }
 
 ::selection {
-  background: var(--field-accent);
-  color: var(--field-ink);
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 .focus-ring:focus-visible {
   outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-.focus-ring-field:focus-visible {
-  outline: 2px solid var(--field-accent);
   outline-offset: 3px;
 }
 

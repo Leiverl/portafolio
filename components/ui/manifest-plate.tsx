@@ -11,8 +11,8 @@ export function ManifestPlate() {
   const [active, setActive] = useState(0);
 
   return (
-    <div className="rounded-2xl border border-field-line bg-black/20 p-3 sm:p-4">
-      <div className="relative aspect-[16/9] overflow-hidden rounded-xl border border-field-line bg-[#091a16]">
+    <div className="rounded-2xl border border-line bg-surface p-3 sm:p-4">
+      <div className="relative aspect-[16/9] overflow-hidden rounded-xl border border-line bg-surface-raised">
         {projects.map((project, i) => (
           <Image
             key={project.id}
@@ -30,14 +30,14 @@ export function ManifestPlate() {
         ))}
       </div>
 
-      <div className="mt-3 flex items-center justify-between px-1 font-mono text-[11px] text-field-muted">
+      <div className="mt-3 flex items-center justify-between px-1 font-mono text-[11px] text-muted">
         <span>{t.manifest.heading}</span>
         <span>
           {String(active + 1).padStart(2, "0")} / {String(projects.length).padStart(2, "0")}
         </span>
       </div>
 
-      <ul className="mt-2 divide-y divide-field-line border-y border-field-line">
+      <ul className="mt-2 divide-y divide-line border-y border-line">
         {projects.map((project, i) => {
           const isActive = i === active;
           return (
@@ -47,7 +47,7 @@ export function ManifestPlate() {
                 onMouseEnter={() => setActive(i)}
                 onFocus={() => setActive(i)}
                 aria-current={isActive ? "true" : undefined}
-                className="focus-ring-field group flex items-center gap-3 py-3"
+                className="focus-ring group flex items-center gap-3 py-3"
               >
                 <span
                   aria-hidden
@@ -60,12 +60,12 @@ export function ManifestPlate() {
                 <span className="min-w-0 flex-1">
                   <span
                     className={`block font-display text-lg font-semibold leading-tight tracking-[-0.01em] transition-colors duration-150 ${
-                      isActive ? "text-field-fg" : "text-field-muted group-hover:text-field-fg"
+                      isActive ? "text-foreground" : "text-muted group-hover:text-foreground"
                     }`}
                   >
                     {project.name}
                   </span>
-                  <span className="mt-0.5 block truncate text-xs text-field-muted">
+                  <span className="mt-0.5 block truncate text-xs text-muted">
                     {project.sector[lang]}
                   </span>
                 </span>
@@ -75,8 +75,8 @@ export function ManifestPlate() {
                   aria-hidden
                   className={`shrink-0 transition duration-200 ease-out ${
                     isActive
-                      ? "translate-x-0.5 -translate-y-0.5 text-field-accent opacity-100"
-                      : "text-field-muted opacity-40"
+                      ? "translate-x-0.5 -translate-y-0.5 text-accent opacity-100"
+                      : "text-muted opacity-40"
                   }`}
                 />
               </a>
@@ -85,7 +85,7 @@ export function ManifestPlate() {
         })}
       </ul>
 
-      <div className="mt-3 flex items-center justify-between gap-3 px-1 font-mono text-[10px] text-field-muted">
+      <div className="mt-3 flex items-center justify-between gap-3 px-1 font-mono text-[10px] text-muted">
         <span>{t.manifest.provenance}</span>
         <span>{t.manifest.coord}</span>
       </div>

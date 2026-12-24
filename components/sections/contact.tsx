@@ -8,14 +8,14 @@ export function Contact() {
   const { t } = useApp();
 
   return (
-    <section id="contact" className="scroll-mt-24 bg-field text-field-fg">
+    <section id="contact" className="scroll-mt-24 border-t border-line bg-surface text-foreground">
       <div className="mx-auto max-w-6xl px-5 py-24 md:px-8 md:py-32">
         <div className="grid gap-12 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <h2 className="font-display text-[clamp(3.25rem,8vw,6.75rem)] font-bold leading-[0.9] tracking-[-0.035em]">
               {t.contact.heading}
             </h2>
-            <p className="mt-6 max-w-md text-lg leading-relaxed text-field-muted">
+            <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">
               {t.contact.intro}
             </p>
           </div>
@@ -23,7 +23,7 @@ export function Contact() {
           <div className="flex flex-col gap-3 lg:col-span-5">
             <a
               href={`mailto:${siteConfig.email}`}
-              className="focus-ring-field group flex h-14 items-center justify-between rounded-full bg-field-accent px-6 text-base font-semibold text-field-ink transition-colors duration-150 hover:bg-field-fg hover:text-field active:scale-[0.98]"
+              className="focus-ring group flex h-14 items-center justify-between rounded-full bg-accent px-6 text-base font-semibold text-on-accent transition-colors duration-150 hover:bg-foreground hover:text-background active:scale-[0.98]"
             >
               <span className="inline-flex items-center gap-2.5">
                 <EnvelopeSimple size={19} weight="bold" aria-hidden />
@@ -41,7 +41,7 @@ export function Contact() {
                 href={siteConfig.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="focus-ring-field inline-flex h-12 items-center justify-center gap-2 rounded-full border border-field-line text-sm font-semibold text-field-fg transition-colors duration-150 hover:border-field-accent hover:text-field-accent active:scale-[0.98]"
+                className="focus-ring inline-flex h-12 items-center justify-center gap-2 rounded-full border border-line text-sm font-semibold text-foreground transition-colors duration-150 hover:border-accent hover:text-accent active:scale-[0.98]"
               >
                 <GithubLogo size={17} weight="bold" aria-hidden />
                 {t.contact.github}
@@ -50,13 +50,13 @@ export function Contact() {
                 href={siteConfig.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="focus-ring-field inline-flex h-12 items-center justify-center gap-2 rounded-full border border-field-line text-sm font-semibold text-field-fg transition-colors duration-150 hover:border-field-accent hover:text-field-accent active:scale-[0.98]"
+                className="focus-ring inline-flex h-12 items-center justify-center gap-2 rounded-full border border-line text-sm font-semibold text-foreground transition-colors duration-150 hover:border-accent hover:text-accent active:scale-[0.98]"
               >
                 <LinkedinLogo size={17} weight="bold" aria-hidden />
                 {t.contact.linkedin}
               </a>
             </div>
-            <p className="mt-2 px-2 font-mono text-xs text-field-muted">{siteConfig.email}</p>
+            <p className="mt-2 px-2 font-mono text-xs text-muted">{siteConfig.email}</p>
           </div>
         </div>
       </div>

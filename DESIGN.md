@@ -2,7 +2,7 @@
 
 ## Direction
 
-**Registro de exportación.** The portfolio reads like a well-printed traceability ledger from coastal Ecuador: a deep mangrove field for the opening and closing statements, cool salt paper for reading, and a shrimp-coral stamp for actions and data markers. It replaces the earlier cream/gold cadastral-survey look (corner ticks, fake parcel diagram, monograms and gradient covers) with real project plates and ledger rows.
+**Registro de exportación.** The portfolio reads like a well-printed traceability ledger from coastal Ecuador: bright salt-paper surfaces across the whole light experience, deep mangrove ink for type, and a shrimp-coral stamp for actions and data markers. Light is the primary theme on every section (nav, hero, projects, contact, footer); dark mode is an opt-in inversion of the same tokens. It replaces the earlier cream/gold cadastral-survey look (corner ticks, fake parcel diagram, monograms and gradient covers) with real project plates and ledger rows.
 
 ## Palette
 
@@ -17,12 +17,8 @@
 | `--accent` | `#c0461e` | `#ff8a65` | Links, actions, badges |
 | `--accent-strong` | `#a63a16` | `#ffa184` | Hover state of accent fills |
 | `--on-accent` | `#fff7f0` | `#1a0c06` | Text on accent |
-| `--field` | `#0e2b25` | `#081512` | Hero / contact / nav field |
-| `--field-fg` | `#eef2e8` | `#eef2e8` | Text on field |
-| `--field-muted` | `#a9c0b5` | `#93aca1` | Secondary text on field |
-| `--field-line` | `#29443d` | `#213a33` | Rules on field |
-| `--field-accent` | `#ff8a65` | `#ff8a65` | Primary action on field |
-| `--field-ink` | `#1a0c06` | `#1a0c06` | Text on field accent |
+
+No permanently dark "field" bands exist in light mode: hero, navbar, contact and footer all use `background` / `surface` / `foreground` tokens, so they follow the light theme by default and invert cleanly in dark mode.
 
 Project accents (`lib/site-config.ts`) are used only as small status dots, never as text colour or overlay tints.
 
@@ -41,7 +37,7 @@ Project accents (`lib/site-config.ts`) are used only as small status dots, never
 - No repeated icon-card grid. Projects are editorial records; skills are a definition list; extra repos are ruled rows.
 - Featured order: Velmac (flagship, with a three-shot gallery under the cover), Pristino, UniFix TI, PetCare. Covers are real screenshots of each live product, not mocks or painterly overlays.
 - No `content-visibility: auto` on sections: every section paints its content and ground on first scroll so backgrounds and copy never appear blank.
-- Header is a constant dark field bar, fixed, with 44px controls on mobile and 40px on desktop.
+- Header is a light translucent bar in light mode (dark in dark mode), fixed, with 44px controls on mobile and 40px on desktop.
 
 ## Signature Element
 
@@ -57,6 +53,6 @@ Project accents (`lib/site-config.ts`) are used only as small status dots, never
 ## Accessibility
 
 - Contrast checked for body, muted and accent pairs in both themes.
-- Visible `:focus-visible` rings on both light sections (`.focus-ring`) and field surfaces (`.focus-ring-field`).
+- Visible `:focus-visible` rings using `.focus-ring` on every interactive element in both themes.
 - Semantic landmarks, single `h1`, section `h2`, project `h3`, descriptive alt text on active cover, `aria-current` on active manifest row.
 - Theme and language preferences persist in `localStorage`; document `lang` follows the toggle.

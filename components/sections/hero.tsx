@@ -22,7 +22,7 @@ export function Hero() {
   const { t } = useApp();
 
   return (
-    <section className="relative overflow-hidden bg-field text-field-fg">
+    <section className="relative overflow-hidden border-b border-line bg-background text-foreground">
       <div className="mx-auto flex min-h-dvh max-w-6xl flex-col justify-center px-5 pb-16 pt-28 md:px-8 md:pb-20 md:pt-32">
         <motion.div
           variants={container}
@@ -36,12 +36,12 @@ export function Hero() {
               className="font-display text-[clamp(2.5rem,7.4vw,5.5rem)] font-bold leading-[0.95] tracking-[-0.035em] text-pretty"
             >
               <span className="block">{t.hero.titleStart}</span>
-              <span className="block text-field-accent">{t.hero.titleEnd}</span>
+              <span className="block text-accent">{t.hero.titleEnd}</span>
             </motion.h1>
 
             <motion.p
               variants={item}
-              className="mt-6 max-w-[46ch] text-lg leading-relaxed text-field-muted md:text-xl"
+              className="mt-6 max-w-[46ch] text-lg leading-relaxed text-muted md:text-xl"
             >
               {t.hero.sub}
             </motion.p>
@@ -49,7 +49,7 @@ export function Hero() {
             <motion.div variants={item} className="mt-9 flex flex-wrap items-center gap-3">
               <a
                 href="#projects"
-                className="focus-ring-field group inline-flex h-12 items-center gap-2 rounded-full bg-field-accent px-6 text-sm font-semibold text-field-ink transition-[background-color,color,transform] duration-150 ease-out hover:bg-field-fg hover:text-field active:scale-[0.98]"
+                className="focus-ring group inline-flex h-12 items-center gap-2 rounded-full bg-accent px-6 text-sm font-semibold text-on-accent transition-[background-color,color,transform] duration-150 ease-out hover:bg-foreground hover:text-background active:scale-[0.98]"
               >
                 {t.hero.primary}
                 <ArrowRight
@@ -63,7 +63,7 @@ export function Hero() {
                 href={siteConfig.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="focus-ring-field inline-flex h-12 items-center gap-2 rounded-full border border-field-line px-6 text-sm font-semibold text-field-fg transition-colors duration-150 ease-out hover:border-field-accent hover:text-field-accent active:scale-[0.98]"
+                className="focus-ring inline-flex h-12 items-center gap-2 rounded-full border border-line px-6 text-sm font-semibold text-foreground transition-colors duration-150 ease-out hover:border-accent hover:text-accent active:scale-[0.98]"
               >
                 {t.hero.secondary}
                 <ArrowUpRight size={16} weight="bold" aria-hidden />
