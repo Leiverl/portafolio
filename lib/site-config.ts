@@ -4,17 +4,17 @@ export type Project = {
   repo: string;
   demo: string | null;
   accent: string;
-  monogram: string;
   stack: string[];
   fact: string;
   img: string;
+  sector: { es: string; en: string };
   tagline: { es: string; en: string };
   description: { es: string; en: string };
   featured?: boolean;
 };
 
 export const siteConfig = {
-  name: "Leiver",
+  name: "Leiver Lazo",
   handle: "Leiverl",
   github: "https://github.com/Leiverl",
   linkedin: "https://www.linkedin.com/in/leiver-lazo-989493412",
@@ -31,11 +31,11 @@ export const projects: Project[] = [
     repo: "https://github.com/Leiverl/pristino",
     demo: null,
     accent: "#34d399",
-    monogram: "P",
     stack: ["NestJS 11", "Next.js 16", "Prisma", "PostgreSQL", "Expo", "TFLite", "Turborepo"],
     fact: "Monorepo Turborepo · 10 migraciones",
     img: "/projects/pristino.png",
     featured: true,
+    sector: { es: "Agroexportación · Trazabilidad", en: "Agri-export · Traceability" },
     tagline: {
       es: "Trazabilidad sanitaria del camarón",
       en: "Shrimp traceability reimagined",
@@ -51,10 +51,10 @@ export const projects: Project[] = [
     repo: "https://github.com/Leiverl/unifix",
     demo: "https://unifix.vercel.app",
     accent: "#fbbf24",
-    monogram: "U",
     stack: ["NestJS", "Prisma", "Next.js 14", "Expo", "PostgreSQL"],
     fact: "26 tests E2E (Playwright)",
     img: "/projects/unifix.svg",
+    sector: { es: "Educación · Soporte TI", en: "Education · IT support" },
     tagline: {
       es: "Gestión de incidentes universitarios",
       en: "University IT incident management",
@@ -70,10 +70,10 @@ export const projects: Project[] = [
     repo: "https://github.com/Leiverl/restaurante",
     demo: null,
     accent: "#fb7185",
-    monogram: "G",
     stack: ["Next.js 14", "NestJS 10", "TypeORM", "PostgreSQL"],
     fact: "Menú, reservas y pedidos en tiempo real",
     img: "/projects/gourmetsync.webp",
+    sector: { es: "Hostelería · Pedidos", en: "Hospitality · Orders" },
     tagline: {
       es: "Plataforma integral de restaurantes",
       en: "All-in-one restaurant platform",
@@ -89,10 +89,10 @@ export const projects: Project[] = [
     repo: "https://github.com/Leiverl/adopcion_mascotas",
     demo: null,
     accent: "#38bdf8",
-    monogram: "P",
     stack: ["NestJS 11", "Angular 20", "Flutter", "MongoDB", "Socket.IO"],
     fact: "3 clientes: API, panel y app",
     img: "/projects/petcare.svg",
+    sector: { es: "Refugios · Adopción", en: "Shelters · Adoption" },
     tagline: {
       es: "Adopción de mascotas, 3 clientes",
       en: "Pet adoption, 3 clients",

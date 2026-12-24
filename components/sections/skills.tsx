@@ -1,8 +1,6 @@
 "use client";
 
 import { useApp } from "@/components/app-provider";
-import { Reveal } from "@/components/ui/reveal";
-import { SurveyRule } from "@/components/ui/survey-rule";
 import { skillGroups } from "@/lib/site-config";
 
 export function Skills() {
@@ -11,37 +9,35 @@ export function Skills() {
   return (
     <section
       id="skills"
-      className="cv-auto border-y border-line bg-surface mx-auto max-w-6xl scroll-mt-24 px-5 py-24 md:px-8 md:py-32"
+      className="cv-auto scroll-mt-24 border-y border-line bg-surface"
     >
-      <Reveal className="max-w-md">
-        <h2 className="font-display text-4xl font-semibold uppercase leading-none tracking-tight sm:text-5xl">
-          {t.skills.heading}
-        </h2>
-        <SurveyRule />
-        <p className="mt-5 text-sm text-muted">{t.skills.intro}</p>
-      </Reveal>
+      <div className="mx-auto max-w-6xl px-5 py-24 md:px-8 md:py-28">
+        <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-7">
+            <h2 className="font-display text-[clamp(2.5rem,5vw,4rem)] font-bold leading-[0.95] tracking-[-0.03em]">
+              {t.skills.heading}
+            </h2>
+          </div>
+          <p className="max-w-sm text-base text-muted lg:col-span-5 lg:justify-self-end">
+            {t.skills.intro}
+          </p>
+        </div>
 
-      <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-        {skillGroups.map((group, i) => (
-          <Reveal key={group.id} delay={i * 0.05}>
-            <div className="flex h-full flex-col gap-3 rounded-xl border border-line bg-background p-5">
-              <h3 className="font-mono text-xs uppercase tracking-[0.14em] text-muted">
+        <dl className="mt-12 border-t border-line md:mt-16">
+          {skillGroups.map((group) => (
+            <div
+              key={group.id}
+              className="grid gap-2.5 border-b border-line py-6 md:grid-cols-12 md:items-baseline md:gap-6 md:py-7"
+            >
+              <dt className="font-display text-2xl font-semibold tracking-[-0.02em] md:col-span-3">
                 {t.skills.groups[group.id]}
-              </h3>
-              <ul className="flex flex-wrap gap-1.5">
-                {group.skills.map((skill) => (
-                  <li
-                    key={skill}
-                    className="flex items-center gap-1.5 rounded-md bg-surface-raised px-2.5 py-1.5 font-mono text-xs"
-                  >
-                    <span aria-hidden className="size-1 rounded-full bg-accent" />
-                    {skill}
-                  </li>
-                ))}
-              </ul>
+              </dt>
+              <dd className="text-pretty text-base leading-relaxed text-muted md:col-span-9 md:text-lg">
+                {group.skills.join(", ")}
+              </dd>
             </div>
-          </Reveal>
-        ))}
+          ))}
+        </dl>
       </div>
     </section>
   );

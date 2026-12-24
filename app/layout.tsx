@@ -1,38 +1,20 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Barlow_Condensed, Instrument_Sans, IBM_Plex_Mono } from "next/font/google";
 import { AppProvider } from "@/components/app-provider";
 import "./globals.css";
-
-const barlowCondensed = Barlow_Condensed({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-});
-
-const instrumentSans = Instrument_Sans({
-  variable: "--font-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-});
-
-const plexMono = IBM_Plex_Mono({
-  variable: "--font-mono",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ?? "https://portafolio-leiver.vercel.app",
   ),
   title: {
-    default: "Leiver — Full-stack developer",
-    template: "%s — Leiver",
+    default: "Leiver Lazo · Full-stack developer",
+    template: "%s · Leiver Lazo",
   },
   description:
-    "Full-stack developer from Ecuador building web and mobile platforms on TypeScript, Node and PostgreSQL.",
+    "Full-stack developer from El Oro, Ecuador building web and mobile platforms on TypeScript, Node and PostgreSQL.",
   keywords: [
+    "Leiver Lazo",
     "full-stack developer",
     "NestJS",
     "Next.js",
@@ -41,18 +23,18 @@ export const metadata: Metadata = {
     "Ecuador",
   ],
   openGraph: {
-    title: "Leiver — Full-stack developer",
+    title: "Leiver Lazo · Full-stack developer",
     description:
-      "Full-stack developer from Ecuador building web and mobile platforms on TypeScript, Node and PostgreSQL.",
+      "Full-stack developer from El Oro, Ecuador building web and mobile platforms on TypeScript, Node and PostgreSQL.",
     type: "website",
     locale: "es_EC",
-    siteName: "Leiver",
+    siteName: "Leiver Lazo",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Leiver — Full-stack developer",
+    title: "Leiver Lazo · Full-stack developer",
     description:
-      "Full-stack developer from Ecuador building web and mobile platforms on TypeScript, Node and PostgreSQL.",
+      "Full-stack developer from El Oro, Ecuador building web and mobile platforms on TypeScript, Node and PostgreSQL.",
   },
 };
 
@@ -68,11 +50,7 @@ try {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html
-      lang="es"
-      className={`${barlowCondensed.variable} ${instrumentSans.variable} ${plexMono.variable} h-full antialiased`}
-      suppressHydrationWarning
-    >
+    <html lang="es" className="h-full antialiased" suppressHydrationWarning>
       <head>
         <Script id="theme-init" strategy="beforeInteractive">
           {themeScript}

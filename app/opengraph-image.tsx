@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Leiver — Full-stack developer";
+export const alt = "Leiver Lazo · Full-stack developer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -14,46 +14,37 @@ export default function OpengraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          padding: 64,
-          background: "#09090b",
-          color: "#f4f4f5",
+          padding: 72,
+          background: "#0e2b25",
+          color: "#eef2e8",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <div
-            style={{
-              width: 48,
-              height: 48,
-              borderRadius: 12,
-              background: "#34d399",
-              color: "#052e16",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 26,
-              fontWeight: 700,
-            }}
-          >
-            L
+        <div style={{ display: "flex", alignItems: "baseline", gap: 12 }}>
+          <div style={{ fontSize: 34, fontWeight: 700, letterSpacing: -1 }}>
+            Leiver Lazo
           </div>
-          <div style={{ fontSize: 28, fontWeight: 600 }}>Leiver</div>
-          <div style={{ fontSize: 20, color: "#a1a1aa" }}>· Ecuador</div>
+          <div style={{ fontSize: 34, fontWeight: 700, color: "#ff8a65" }}>.</div>
+          <div style={{ fontSize: 22, color: "#a9c0b5", marginLeft: 8 }}>
+            Full-stack developer
+          </div>
         </div>
+
         <div
           style={{
-            fontSize: 64,
-            lineHeight: 1.05,
-            fontWeight: 600,
-            letterSpacing: -2,
             display: "flex",
             flexDirection: "column",
+            fontSize: 82,
+            lineHeight: 1.02,
+            fontWeight: 700,
+            letterSpacing: -3.5,
           }}
         >
-          <div>Full-stack developer</div>
-          <div style={{ color: "#34d399" }}>from backend to mobile.</div>
+          <div>Software completo,</div>
+          <div style={{ color: "#ff8a65" }}>del backend al móvil.</div>
         </div>
-        <div style={{ fontSize: 24, color: "#a1a1aa" }}>
-          TypeScript · Node · PostgreSQL · React
+
+        <div style={{ display: "flex", fontSize: 24, color: "#a9c0b5" }}>
+          El Oro, Ecuador · TypeScript · NestJS · Next.js · PostgreSQL
         </div>
       </div>
     ),

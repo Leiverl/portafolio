@@ -8,9 +8,9 @@ Next.js 16 · Tailwind CSS v4 · TypeScript · motion · Phosphor Icons.
 
 - Bilingüe Español / Inglés (toggle en el navbar, persiste en `localStorage`)
 - Tema claro / oscuro (sigue el sistema por defecto, manual con persistencia)
-- Secciones: Hero (plano catastral), Sobre mí, Proyectos destacados, Habilidades, Más en GitHub y Contacto
+- Secciones: Portada con registro interactivo de proyectos, Sobre mí, Proyectos, Habilidades, Más en GitHub y Contacto
 - 4 proyectos destacados con stack, enlace al código y demo en vivo cuando está disponible
-- Animaciones de entrada respetuosas con `prefers-reduced-motion`
+- Tipografías auto-hospedadas en `public/fonts` y animaciones de entrada respetuosas con `prefers-reduced-motion`
 
 ## Desarrollo
 
