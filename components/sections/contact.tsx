@@ -29,8 +29,10 @@ export function Contact() {
 
           <div className="flex flex-col gap-3 lg:col-span-5">
             <a
-              href={`mailto:${siteConfig.email}`}
-              aria-label={`${t.contact.email}: ${siteConfig.email}`}
+              href={siteConfig.emailCompose}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${t.contact.email}: ${siteConfig.email} (Gmail)`}
               className="focus-ring group flex h-14 items-center justify-between gap-3 rounded-full bg-accent px-6 text-sm font-semibold text-on-accent transition-colors duration-150 hover:bg-foreground hover:text-background active:scale-[0.98] sm:text-base"
             >
               <span className="inline-flex min-w-0 items-center gap-2.5">

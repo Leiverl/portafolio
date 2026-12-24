@@ -20,6 +20,8 @@ export const siteConfig = {
   github: "https://github.com/Leiverl",
   linkedin: "https://www.linkedin.com/in/leiver-lazo-989493412",
   email: "leiverlazo94@gmail.com",
+  emailCompose:
+    "https://mail.google.com/mail/?view=cm&fs=1&to=leiverlazo94@gmail.com",
   phone: "+593961395568",
   phoneDisplay: "+593 96 139 5568",
   whatsapp: "593961395568",
