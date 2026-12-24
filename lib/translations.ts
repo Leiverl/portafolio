@@ -23,7 +23,8 @@ const es = {
   },
   about: {
     heading: "Sobre mí",
-    body1: "Soy Leiver Lazo, desarrollador full-stack de El Oro, Ecuador. Me gusta construir productos completos, desde la base de datos hasta la app móvil, con código limpio, buenas decisiones de arquitectura y repositorios que cualquiera pueda abrir.",
+    role: "Full Stack Junior",
+    body1: "Soy Leiver Lazo, desarrollador Full Stack Junior de El Oro, Ecuador. Me gusta construir productos completos, desde la base de datos hasta la app móvil, con código limpio, buenas decisiones de arquitectura y repositorios que cualquiera pueda abrir.",
     body2: "Trabajo con JavaScript y TypeScript de punta a punta: NestJS y Node en el backend, Next.js y Angular en la web, React Native y Flutter en el móvil, PostgreSQL y MongoDB en datos, y hago análisis de datos cuando el negocio lo necesita. Además me acoplo fácil a cualquier equipo o stack: si el proyecto requiere otra tecnología, proceso o herramienta, la aprendo y la asumo sin fricción.",
     highlights: [
       "Trazabilidad EUDR de exportación de camarón",
@@ -105,7 +106,8 @@ const en: typeof es = {
   },
   about: {
     heading: "About",
-    body1: "I'm Leiver Lazo, a full-stack developer from El Oro, Ecuador. I enjoy building complete products, from the database to the mobile app, with clean code, sound architecture decisions and repositories anyone can open.",
+    role: "Junior Full-Stack Developer",
+    body1: "I'm Leiver Lazo, a junior full-stack developer from El Oro, Ecuador. I enjoy building complete products, from the database to the mobile app, with clean code, sound architecture decisions and repositories anyone can open.",
     body2: "I work end-to-end with JavaScript and TypeScript: NestJS and Node on the backend, Next.js and Angular on the web, React Native and Flutter on mobile, PostgreSQL and MongoDB for data, plus data analysis when the business needs it. I also adapt easily to any team or stack: if the project needs another technology, process or tool, I learn it and take it on without friction.",
     highlights: [
       "EUDR traceability for shrimp exports",

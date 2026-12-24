@@ -14,7 +14,10 @@ export function About() {
           <h2 className="font-display text-[clamp(2.5rem,5vw,4rem)] font-bold leading-[0.95] tracking-[-0.03em]">
             {t.about.heading}
           </h2>
-          <p className="mt-5 inline-flex items-center gap-2 text-sm text-muted">
+          <p className="mt-4 font-display text-xl font-semibold tracking-[-0.01em] text-accent md:text-2xl">
+            {t.about.role}
+          </p>
+          <p className="mt-4 inline-flex items-center gap-2 text-sm text-muted">
             <MapPin size={16} weight="bold" aria-hidden />
             {t.about.location}
           </p>
