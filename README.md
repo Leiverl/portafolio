@@ -31,5 +31,5 @@ npm run start   # sirve el build
 
 Deploy estándar de Next.js en Vercel.
 
-- Variable opcional `NEXT_PUBLIC_SITE_URL` (tu dominio, ej. `https://portafolio-leiver.vercel.app`) para resolver la imagen de Open Graph. Sin ella se usa un fallback.
+- Variable opcional `NEXT_PUBLIC_SITE_URL` (tu dominio, ej. `https://portafolio-chi-ivory.vercel.app`) para resolver la imagen de Open Graph. Sin ella se usa un fallback.
 - Para servir las portadas SVG (`/projects/*.svg`) se habilitó `images.dangerouslyAllowSVG` con una CSP restrictiva (`script-src 'none'`) en `next.config.ts`. Las portadas de proyectos viven en `public/projects/` y se referencian desde `lib/site-config.ts`.
