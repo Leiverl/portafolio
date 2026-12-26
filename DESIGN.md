@@ -35,7 +35,7 @@ Project accents (`lib/site-config.ts`) are used only as small status dots, never
 - Container `max-w-6xl` with `px-5 md:px-8`; sections `py-24 md:py-28/32`.
 - 12-column grid: hero copy (7) + manifest plate (5); about heading (4) + copy (7, offset to column 6); projects alternate plate (7) and copy (5).
 - No repeated icon-card grid. Projects are editorial records; skills are a definition list; extra repos are ruled rows.
-- Featured order: Velmac (flagship, with a three-shot gallery under the cover), Pristino, UniFix TI, PetCare. Covers are real screenshots of each live product, not mocks or painterly overlays.
+- Featured order: DentixSafe (flagship, with a three-shot gallery under the cover), Pristino, UniFix TI, PetCare. Covers are real screenshots of each live product, not mocks or painterly overlays.
 - No `content-visibility: auto` on sections: every section paints its content and ground on first scroll so backgrounds and copy never appear blank.
 - Header is a light translucent bar in light mode (dark in dark mode), fixed, with 44px controls on mobile and 40px on desktop.
 

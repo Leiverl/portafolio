@@ -32,11 +32,11 @@ export const siteConfig = {
 
 export const projects: Project[] = [
   {
-    id: "velmac",
-    name: "Velmac",
+    id: "dentixsafe",
+    name: "DentixSafe",
     repo: null,
-    demo: "https://velmac.amplify.app",
-    accent: "#2a9d8f",
+    demo: "https://dentixsafe.com",
+    accent: "#0f766e",
     stack: [
       "React 19",
       "Vite 6",
@@ -50,19 +50,19 @@ export const projects: Project[] = [
       es: "Multi-tenant · Odontograma FDI · Facturación SRI",
       en: "Multi-tenant · FDI odontogram · SRI billing",
     },
-    img: "/projects/velmac.webp",
+    img: "/projects/dentixsafe.webp",
     gallery: [
       {
-        src: "/projects/velmac-ficha.webp",
-        alt: { es: "Ficha clínica del paciente en Velmac", en: "Patient clinical record in Velmac" },
+        src: "/projects/dentixsafe-ficha.webp",
+        alt: { es: "Ficha clínica del paciente en DentixSafe", en: "Patient clinical record in DentixSafe" },
       },
       {
-        src: "/projects/velmac-odontograma.webp",
-        alt: { es: "Odontograma interactivo FDI en Velmac", en: "Interactive FDI odontogram in Velmac" },
+        src: "/projects/dentixsafe-odontograma.webp",
+        alt: { es: "Odontograma interactivo FDI en DentixSafe", en: "Interactive FDI odontogram in DentixSafe" },
       },
       {
-        src: "/projects/velmac-facturas.webp",
-        alt: { es: "Facturación y caja con SRI en Velmac", en: "SRI billing and cash desk in Velmac" },
+        src: "/projects/dentixsafe-facturas.webp",
+        alt: { es: "Facturación y caja con SRI en DentixSafe", en: "SRI billing and cash desk in DentixSafe" },
       },
     ],
     featured: true,
@@ -72,8 +72,8 @@ export const projects: Project[] = [
       en: "Clinical records, scheduling and SRI billing",
     },
     description: {
-      es: "SaaS multi-tenant white-label para clínicas y consultorios dentales: odontograma FDI, Formulario 033 MSP, recetas ACESS, facturación electrónica SRI, caja, inventario y WhatsApp con chatbot.",
-      en: "Multi-tenant white-label SaaS for dental clinics and practices: FDI odontogram, MSP Form 033, ACESS prescriptions, SRI e-invoicing, cash desk, inventory and WhatsApp chatbot.",
+      es: "SaaS multi-tenant white-label para clínicas y consultorios dentales: odontograma FDI, Formulario 033 MSP, recetas ACESS, facturación electrónica SRI, caja, inventario, Google Calendar por usuario y WhatsApp con chatbot.",
+      en: "Multi-tenant white-label SaaS for dental clinics and practices: FDI odontogram, MSP Form 033, ACESS prescriptions, SRI e-invoicing, cash desk, inventory, per-user Google Calendar and WhatsApp chatbot.",
     },
   },
   {

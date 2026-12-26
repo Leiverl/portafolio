@@ -16,7 +16,7 @@ A personal portfolio that presents Leiver Lazo as a full-stack developer from El
 
 ## Positioning
 
-Four real end-to-end systems shipped by one developer, led by Velmac (a multi-tenant dental clinic SaaS with SRI billing), followed by EUDR shrimp-export traceability (Pristino), a university IT incident and asset platform (UniFix TI) and a three-client pet adoption ecosystem (PetCare). Breadth across TypeScript, NestJS, Next.js, Angular, Ionic, React Native, Flutter, PostgreSQL and MongoDB, deployed on AWS Amplify and Vercel, plus a stated ability to adopt new stacks quickly.
+Four real end-to-end systems shipped by one developer, led by DentixSafe (a multi-tenant dental clinic SaaS with SRI billing, previously Velmac), followed by EUDR shrimp-export traceability (Pristino), a university IT incident and asset platform (UniFix TI) and a three-client pet adoption ecosystem (PetCare). Breadth across TypeScript, NestJS, Next.js, Angular, Ionic, React Native, Flutter, PostgreSQL and MongoDB, deployed on AWS Amplify and Vercel, plus a stated ability to adopt new stacks quickly.
 
 ## Operating Context
 
@@ -29,8 +29,8 @@ Visitors scan on desktop and mobile, in light or dark environments, and often sw
 - Light / dark theme persisted in localStorage; theme applied before paint.
 - Sections: Hero, About, Featured projects, Skills, Also on GitHub, Scientific publication, Contact, Footer.
 - Scientific article listed with DOI: "Ciencia de Datos e Inteligencia de Negocios para Visualización y Pronóstico de la Productividad y Comercialización del Sector Cacaotero Ecuatoriano", Revista Veritas de Difusão Científica 7(2), 283–307 (2026), https://doi.org/10.61616/rvdc.v7i2.1551; co-authored by Leiver Anibal Lazo Chica.
-- Featured order: Velmac, Pristino, UniFix TI, PetCare. Project facts and live demo links are sourced from `lib/site-config.ts`; covers live in `public/projects/`.
-- Velmac's source repository is private; its card exposes the live demo and a "private source" label instead of a broken repository link.
+- Featured order: DentixSafe, Pristino, UniFix TI, PetCare. Project facts and live demo links are sourced from `lib/site-config.ts`; covers live in `public/projects/`.
+- DentixSafe's source repository is private; its card exposes the live demo at https://dentixsafe.com and a "private source" label instead of a broken repository link.
 - Copy lives in `lib/translations.ts`; public repository count is stated as 10.
 
 ## Brand Commitments
@@ -42,8 +42,8 @@ Visitors scan on desktop and mobile, in light or dark environments, and often sw
 ## Evidence on Hand
 
 - `lib/site-config.ts`: projects, stack, links, email, GitHub, LinkedIn.
-- `public/projects/`: `velmac.webp` plus `velmac-ficha.webp`, `velmac-odontograma.webp`, `velmac-facturas.webp`, `pristino.png`, `unifix.webp`, `petcare.webp`.
-- Live demos verified on 2026-12-24: velmac.amplify.app, pristino-dashboard.amplify.app, unifix-ti.amplify.app, petcare-web.amplify.app, facturacion-frontend-azure.vercel.app.
+- `public/projects/`: `dentixsafe.webp` plus `dentixsafe-ficha.webp`, `dentixsafe-odontograma.webp`, `dentixsafe-facturas.webp`, `pristino.png`, `unifix.webp`, `petcare.webp`.
+- Live demos verified on 2026-12-26: dentixsafe.com, pristino-dashboard.amplify.app, unifix-ti.amplify.app, petcare-web.amplify.app, facturacion-frontend-azure.vercel.app.
 - `lib/translations.ts`: bilingual product copy.
 - No portrait photo, no real testimonials, no project dates or client logos on file.
 
